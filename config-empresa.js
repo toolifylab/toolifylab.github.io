@@ -11,11 +11,11 @@ window.TOOLIFY_EXTRA = {
   tema: 'A',
 
   empresa: {
-    nombre: '',          // nombre de tu empresa o marca
-    pais: '',            // por ejemplo: Venezuela
-    horario: '',         // por ejemplo: Lunes a viernes, 9:00 a 18:00
-    respuesta: '',       // por ejemplo: Respondemos en menos de 24 horas
-    reembolsoDias: '',   // por ejemplo: 7  (solo el número)
+    nombre: 'Toolifylab',          // nombre de tu empresa o marca
+    pais: 'Venezuela',            // por ejemplo: Venezuela
+    horario: 'Lunes a viernes, 9:00 a 18:00',         // por ejemplo: Lunes a viernes, 9:00 a 18:00
+    respuesta: 'Respondemos en menos de 24 horas',       // por ejemplo: Respondemos en menos de 24 horas
+    reembolsoDias: '5',   // por ejemplo: 7  (solo el número)
     redes: {             // pega aquí los enlaces completos (dejar vacío si no tienes)
       instagram: '',
       tiktok: '',
