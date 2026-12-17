@@ -35,7 +35,7 @@ window.TOOLIFY_CONFIG = {
   // 6) TASA DEL DÍA: cuántos bolívares vale 1 dólar. Cámbiala cada día.
   //    Usa punto para los decimales, sin comillas. Ejemplo: 38.45
   tasaBs: 1200,
-  tasaFecha: '24/11/2026',    // fecha de esa tasa, por ejemplo: '10/11/2026'
+  tasaFecha: '30/12/2026',    // fecha de esa tasa, por ejemplo: '10/11/2026'
 
   // 7) Dirección de Fluu, para el botón "Probar 3 días gratis"
   fluuUrl: 'https://jetgui.github.io/fluu-app/'
