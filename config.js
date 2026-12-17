@@ -38,6 +38,6 @@ window.TOOLIFY_CONFIG = {
   tasaFecha: '30/12/2026',    // fecha de esa tasa, por ejemplo: '10/11/2026'
 
   // 7) Dirección de Fluu, para el botón "Probar 3 días gratis"
-  fluuUrl: 'https://jetgui.github.io/fluu-app/'
+  fluuUrl: 'https://toolifylab.github.io/fluu-pruebas/'
 
 };
