@@ -8,7 +8,7 @@ window.TOOLIFY_EXTRA = {
   // Color del fondo: 'A' = turquesa, azul, violeta y rosa
   //                  'B' = lima, turquesa y azul
   //                  'C' = atardecer (amarillo, naranja, rosa y violeta)
-  tema: 'B',
+  tema: 'C',
 
   empresa: {
     nombre: 'Toolifylab',          // nombre de tu empresa o marca
